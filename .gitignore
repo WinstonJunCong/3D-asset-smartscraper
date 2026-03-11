@@ -1,0 +1,5 @@
+.venv/
+agent.log
+docs/
+__pycache__/
+backup/
