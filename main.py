@@ -83,7 +83,7 @@ def run_agent(query: str, skip_dedupe: bool = False) -> list[dict]:
 
 if __name__ == "__main__":
     import argparse
-    parser = argparse.ArgumentParser(description="3D Asset Scavenger Agent")
+    parser = argparse.ArgumentParser(description="3D Asset Smartscraper Agent")
     parser.add_argument("query", nargs="*", help="The search query for 3D assets")
     parser.add_argument("--skip-dedupe", "-s", action="store_true", help="Skip the deduplication stage")
     

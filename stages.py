@@ -34,7 +34,7 @@ def preflight_check(query: str) -> dict:
     try:
         content = call_llm([
             {"role": "system", "content": (
-                "You are a strict prompt validator for a 3D Asset Scavenger.\n"
+                "You are a strict prompt validator for a 3D Asset Smartscraper.\n"
                 "The user wants to find, scrape, and download 3D models, textures, "
                 "PBR materials, or HDRI environments.\n"
                 "Determine if the user's prompt is relevant to finding these assets.\n"
@@ -64,7 +64,7 @@ def stage_plan(query: str) -> list[str]:
 
     try:
         content = call_llm([{"role": "user", "content": (
-            f"You are a search query planner for a 3D Asset Scavenger agent.\n\n"
+            f"You are a search query planner for a 3D Asset Smartscraper agent.\n\n"
             f"User query: \"{query}\"\n"
             f"Target: find as many relevant 3D assets, materials, or textures online as possible.\n\n"
             f"Generate up to {MAX_SEARCH_QUERIES} diverse search queries to find these assets.\n"

@@ -1,10 +1,10 @@
-# 3D Asset Scavenger
+# 3D Asset Smartscraper
 
 An intelligent web scraping agent that autonomously discovers, filters, and curates 3D assets, textures, materials, and HDRI environments across the internet. Powered by LLM-driven query planning and semantic similarity filtering.
 
 ## Overview
 
-The 3D Asset Scavenger is a multi-stage pipeline designed to help 3D artists, game developers, and creative professionals find quality 3D assets. Instead of manually searching dozens of websites, this agent:
+The 3D Asset Smartscraper is a multi-stage pipeline designed to help 3D artists, game developers, and creative professionals find quality 3D assets. Instead of manually searching dozens of websites, this agent:
 
 1. **Validates** your request to ensure it's 3D-asset relevant
 2. **Plans** diverse search queries using an LLM
