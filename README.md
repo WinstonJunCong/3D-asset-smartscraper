@@ -256,7 +256,9 @@ playwright install
 
 ## License
 
-This project is provided as-is for educational and personal use.
+This project is licensed under the [MIT License](LICENSE) - see LICENSE file for details.
+
+You are free to use, modify, and distribute this software, provided you include the original copyright notice and license.
 
 ## Notes
 
